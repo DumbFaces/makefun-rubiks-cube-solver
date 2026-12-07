@@ -1,6 +1,6 @@
 # Make.fun Rubik’s Cube Solver
 
-A deterministic JavaScript solver for 3×3×3 facelet scrambles, using bounded iterative-deepening search in the half-turn metric. It reads each `cube.txt` input and writes a solving move sequence.
+A deterministic JavaScript two-phase solver for 3×3×3 facelet scrambles. It reads each `cube.txt` input and writes a solving move sequence.
 
 ## Run
 
